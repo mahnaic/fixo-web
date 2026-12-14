@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Fixo: Business and Billing</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #1e293b;
+      background: #f8fafc;
+      line-height: 1.68;
+    }
+    nav {
+      background: #fff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 14px 20px;
+    }
+    nav .inner {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    nav a { color: #1254d8; text-decoration: none; font-weight: 600; font-size: 0.94rem; }
+    nav .links { display: flex; flex-wrap: wrap; gap: 16px; }
+    main {
+      max-width: 820px;
+      margin: 28px auto 48px;
+      padding: 32px;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+    }
+    h1 { margin-top: 0; color: #0f172a; }
+    h2 { color: #1254d8; margin-top: 28px; font-size: 1.15rem; }
+    a { color: #1254d8; }
+    .meta { color: #64748b; font-size: 0.92rem; margin-bottom: 20px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="inner">
+      <a href="index.html">Fixo: Business and Billing</a>
+      <div class="links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="account-deletion.html">Account Deletion</a>
+        <a href="terms-of-service.html">Terms</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 14, 2026 &middot; App: <strong>Fixo: Business and Billing</strong> &middot; Package: <code>com.aistudio.fixo.mrxkpq</code></p>
+
+    <p>This Privacy Policy describes how <strong>Fixo: Business and Billing</strong> ("Fixo", "we", "our") collects, uses, stores, and protects your information when you use the Fixo Android application.</p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li><strong>Google Account Information:</strong> When you sign in with Google, we receive your display name, email address, and unique authentication user ID (UID) via Firebase Authentication to identify your account and manage workspace access.</li>
+      <li><strong>User-Entered Business Data:</strong> Information you voluntarily record in Fixo, including business profile details (business name, business address/location, phone number, GSTIN, business type, currency symbol), product catalog items, barcodes, sales invoices, expenses, suppliers/vendors, production batches, raw material inward logs, customer dispatches, staff attendance, and team workspace invitations or join codes.</li>
+      <li><strong>Local Device Preferences:</strong> Selected app language, active workspace preference, and thermal printer connection settings (Bluetooth printer name/MAC address or Wi-Fi printer IP/port) stored locally on your device using Android DataStore.</li>
+    </ul>
+
+    <h2>2. Device Permissions &amp; How They Are Used</h2>
+    <ul>
+      <li><strong>Camera (<code>CAMERA</code>):</strong> Used strictly to scan product barcodes and QR codes when you open the barcode scanner. Camera frames are processed locally on-device via Google ML Kit and are never uploaded or saved as photos.</li>
+      <li><strong>Bluetooth (<code>BLUETOOTH_CONNECT</code>, legacy <code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code>):</strong> Used strictly to list and connect to paired Bluetooth ESC/POS thermal receipt printers when you choose to print bills.</li>
+      <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used to sync your workspace data securely with Firebase Cloud Firestore, send print jobs to local Wi-Fi thermal printers, and optionally look up unrecognized barcode numbers in public product databases (Open Food Facts, Open Beauty Facts, Open Products Facts, and UPCitemdb) to auto-fill product names. Only the scanned barcode digits are queried—never your personal or business details.</li>
+    </ul>
+
+    <h2>3. Data Storage, Security &amp; Third-Party Services</h2>
+    <p>Your account and workspace records are stored securely using <strong>Google Firebase Authentication</strong> and <strong>Google Cloud Firestore</strong> with encrypted transit (HTTPS/TLS) and role-based database security rules.</p>
+    <p>We do <strong>not</strong> sell, rent, or trade your personal or business data to third parties. Fixo does <strong>not</strong> include third-party advertising SDKs and does <strong>not</strong> collect or use the Android Advertising ID.</p>
+
+    <h2>4. Multi-User Team Workspaces &amp; Exports</h2>
+    <p>When a workspace Owner invites staff members using their Gmail address or a temporary team join code, those invited users can access and update records in that workspace according to their assigned role (Owner, Supervisor, or Accountant). Owners can change roles, revoke invites/join codes, or remove team members at any time.</p>
+    <p>PDF invoices, thermal receipts, and CSV/PDF module reports are generated locally on your device and are shared only when you explicitly choose Share, Print, or Download.</p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>We retain your account and business records for as long as your account remains active so your data stays synced across devices. You can request permanent deletion of your account and all associated cloud data at any time by following the steps on our <a href="account-deletion.html">Account &amp; Data Deletion page</a>.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Fixo is a business operations and billing tool intended for adults and business operators. It is not directed to children under the age of 13, and we do not knowingly collect data from children.</p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any updates will be published on this page with a revised effective date.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have questions or requests regarding your privacy or data, please email us at <a href="mailto:mahnaic@gmail.com">mahnaic@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
